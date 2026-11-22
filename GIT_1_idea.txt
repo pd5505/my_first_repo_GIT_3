@@ -1,0 +1,12 @@
+Z uwagi na to, że proces obliczeń statystycznych i testowania wyników eksperymentów naukowych
+niejednokrotnie wiąże się z wieloma emocjami, sugestiami i wyzwaniami jednocześnie przesądzając
+o tym jaką wartość naukową mają przeprowadzone badania system kontroli wersji może pomóc znormalizować,
+ujednolicić i utransparentnić ten proces.
+
+Dzięki GIT można udostępnić wszystkim członkom grupy badawczej komendy, obliczenia i działania wykonane na 
+wynikach eksperymentalnych.
+
+Jeśli pojawią się wątpliwości dotyczące wyniku testów statystycznych można wrócić i poprawić kod i działania.
+
+Docelowo dzięki zastosownaiu GIT możnaby udostępnić do wglądu cały proces obliczeń statystycznych recenzentowi
+artykułu naukowego przed opublikowaniem artykułu co pozwoliłoby wykluczyć publikacje z wynikiem fałszywie pozytywnym.
