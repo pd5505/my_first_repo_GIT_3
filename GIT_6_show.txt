@@ -1,0 +1,13 @@
+commit d70481c54a24cb021d34faff4ec31db2a1e5885a
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Thu Nov 26 18:06:20 2026 +0100
+
+    dodano README
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..561102b
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1 @@
++**System kontroli wersji**, my_first_repo_GIT_3, Franciszek Styszyński, *pd5505*

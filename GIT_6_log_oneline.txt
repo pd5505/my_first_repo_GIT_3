@@ -1,0 +1,6 @@
+76f4eba dodano GIT_5_diff
+d70481c dodano README
+f1672ed comit łączny
+ec94aa8 git status2
+f3c0bc6 zmiana
+c32e70b zrobione
