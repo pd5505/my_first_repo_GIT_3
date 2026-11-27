@@ -1,0 +1,7 @@
+Zmodyfikowano plik drugi_plik.txt w następujący sposób:
+- plik był pusty i dopisano do niego dwie linijki, czyli sentencję Lorem ipsum zaczynając od 1 linii.
+
+Zmodyfikowano plik nowy_plik.txt w następujący sposób:
+-plik był pusty i na samym początku (w pierwszej linii) dodano do niego 'hello world'.
+
+
