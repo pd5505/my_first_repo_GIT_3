@@ -1,0 +1,14 @@
+* af6c0b6 Merge branch 'test'
+*   513b97a Merge branch 'test'
+|\  
+| * ca059a5 dodano README
+| * 193d7a7 dodano 3 pliki: status, log i ls
+* | ab55997 dodano README
+|/  
+* 77c4c5c Dodano 3 pliki txt
+* 76f4eba dodano GIT_5_diff
+* d70481c dodano README
+* f1672ed comit łączny
+* ec94aa8 git status2
+* f3c0bc6 zmiana
+* c32e70b zrobione
