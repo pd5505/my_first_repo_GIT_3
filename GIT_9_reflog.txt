@@ -1,0 +1,42 @@
+bf6fc3a HEAD@{0}: commit: dodano GIT_9_reset
+f2a95aa HEAD@{1}: reset: moving to HEAD~1
+711c082 HEAD@{2}: commit (amend): GIT_9: historia przed resetem
+b9b7b68 HEAD@{3}: commit (amend): dodano GIT_9_log
+a90a6a0 HEAD@{4}: commit: dodano GIT_9_log
+f2a95aa HEAD@{5}: commit: dodano GIT_8_cherry-pick_done
+812e3e4 HEAD@{6}: cherry-pick: dodano GIT_8_cherry-pick
+0d96d35 HEAD@{7}: checkout: moving from test to master
+48f0afe HEAD@{8}: commit: dodano GIT_8_cherry-pick
+437b547 HEAD@{9}: checkout: moving from master to test
+0d96d35 HEAD@{10}: commit: dodano GIT_8_rebase
+5573904 HEAD@{11}: rebase (finish): returning to refs/heads/master
+5573904 HEAD@{12}: rebase (squash): połączone komity stan i uzupełnienie GIT_8
+743a378 HEAD@{13}: rebase (start): checkout HEAD~2
+844a6e6 HEAD@{14}: commit: GIT_8: uzupełnienie
+743a378 HEAD@{15}: commit: GIT_8: stan repozytorium
+a2db351 HEAD@{16}: commit: dodano GIT8 branch i GIT8 status
+c0e9059 HEAD@{17}: reset: moving to HEAD
+c0e9059 HEAD@{18}: merge test: Merge made by the 'ort' strategy.
+8edd264 HEAD@{19}: checkout: moving from test to master
+437b547 HEAD@{20}: commit: dodano GIT diff.txt
+0246222 HEAD@{21}: commit: dodano GIT_8_log.txt
+ca059a5 HEAD@{22}: checkout: moving from master to test
+8edd264 HEAD@{23}: commit: dodano GIT stash list
+f5596ac HEAD@{24}: reset: moving to HEAD
+f5596ac HEAD@{25}: commit: dodano GIT_7_branch
+af6c0b6 HEAD@{26}: commit: Merge branch 'test'
+513b97a HEAD@{27}: commit (merge): Merge branch 'test'
+ab55997 HEAD@{28}: checkout: moving from test to master
+ca059a5 HEAD@{29}: commit: dodano README
+193d7a7 HEAD@{30}: checkout: moving from master to test
+ab55997 HEAD@{31}: commit: dodano README
+77c4c5c HEAD@{32}: checkout: moving from test to master
+193d7a7 HEAD@{33}: commit: dodano 3 pliki: status, log i ls
+77c4c5c HEAD@{34}: checkout: moving from master to test
+77c4c5c HEAD@{35}: commit: Dodano 3 pliki txt
+76f4eba HEAD@{36}: commit: dodano GIT_5_diff
+d70481c HEAD@{37}: commit: dodano README
+f1672ed HEAD@{38}: commit: comit łączny
+ec94aa8 HEAD@{39}: commit: git status2
+f3c0bc6 HEAD@{40}: commit: zmiana
+c32e70b HEAD@{41}: commit (initial): zrobione
