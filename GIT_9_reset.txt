@@ -1,0 +1,141 @@
+commit f2a95aab44133e48c36644f041343dda0a5b81c5
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sun Nov 29 15:20:23 2026 +0100
+
+    dodano GIT_8_cherry-pick_done
+
+commit 812e3e49443e405fa223b174f56ac7ffbceaee93
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sun Nov 29 15:16:58 2026 +0100
+
+    dodano GIT_8_cherry-pick
+
+commit 0d96d35e383c77178284e41555248df2f0595910
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 18:43:36 2026 +0100
+
+    dodano GIT_8_rebase
+
+commit 557390420eddff4afde28abcf330dae2d30a5e36
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 18:36:47 2026 +0100
+
+    połączone komity stan i uzupełnienie GIT_8
+    
+    GIT_8: stan repozytorium
+    
+    GIT_8: uzupełnienie
+
+commit a2db35182ad96bf917015eb4a3a78117566004bd
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 18:35:24 2026 +0100
+
+    dodano GIT8 branch i GIT8 status
+
+commit c0e90593607b2a8aa9baceae5fd84f066ea7296b
+Merge: 8edd264 437b547
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 18:33:53 2026 +0100
+
+    Merge branch 'test'
+
+commit 437b547985476a0102cc2ba62dcf38af0b1dcfd5
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 18:33:00 2026 +0100
+
+    dodano GIT diff.txt
+
+commit 02462223a063baf1891b1aa676832dd41a4ff0e6
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 18:29:46 2026 +0100
+
+    dodano GIT_8_log.txt
+
+commit 8edd264e945ddd1aa8d507247797787b512ee5df
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 18:28:03 2026 +0100
+
+    dodano GIT stash list
+
+commit f5596acae4134082552517d5b569981782a4302a
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 12:20:23 2026 +0100
+
+    dodano GIT_7_branch
+
+commit af6c0b6316e83922fedbf1bcef78ba887259facf
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 12:18:41 2026 +0100
+
+    Merge branch 'test'
+
+commit 513b97ae85d82ec8864bce6cc86db4b07a313450
+Merge: ab55997 ca059a5
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 12:13:33 2026 +0100
+
+    Merge branch 'test'
+
+commit ca059a5f6178fab48b65469aafa4d1123225cea7
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 12:00:24 2026 +0100
+
+    dodano README
+
+commit ab559975fa83e5a5e81d9a22b89cd4ee9a10951d
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 11:56:02 2026 +0100
+
+    dodano README
+
+commit 193d7a7806895bf16fd643f5d0dcd0482cb7e67a
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sat Nov 28 11:52:08 2026 +0100
+
+    dodano 3 pliki: status, log i ls
+
+commit 77c4c5c5845b0c1b6478d3574d63f0f4b29aac5f
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Fri Nov 27 19:59:12 2026 +0100
+
+    Dodano 3 pliki txt
+    
+    GIT_6_log.txt
+    GIT_6_log_oneline.txt
+    GIT_6_show.txt
+
+commit 76f4eba644cb163039ff32cc6adceec73fc61ecd
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Fri Nov 27 19:38:55 2026 +0100
+
+    dodano GIT_5_diff
+
+commit d70481c54a24cb021d34faff4ec31db2a1e5885a
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Thu Nov 26 18:06:20 2026 +0100
+
+    dodano README
+
+commit f1672ed26b6157e7c7362c0e0f5cf82147ca9f7c
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Thu Nov 26 17:58:18 2026 +0100
+
+    comit łączny
+
+commit ec94aa88bd223b3c4ba892825efcd7517c39f22d
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Thu Nov 26 17:54:30 2026 +0100
+
+    git status2
+
+commit f3c0bc6b1d8bc69ae2abdffba025f0b449440150
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Thu Nov 26 17:46:24 2026 +0100
+
+    zmiana
+
+commit c32e70b13b17c5b7e1d856d0f06e4c46ad53d3a1
+Author: Franek <pd5505@pjwstk.edu.pl>
+Date:   Sun Nov 22 15:26:37 2026 +0100
+
+    zrobione
