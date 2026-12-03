@@ -1,15 +1,13 @@
+---
 name: Lint Code Base
 
 on:
   push:
-    branches-ignore: [master]
     branches: [master]
   pull_request:
-    branches: [master]
 
 permissions:
   contents: read
-  packages: read
   statuses: write
 
 jobs:
@@ -22,9 +20,8 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Lint Code Base
-        uses: super-linter/super-linter@v8
+      - name: Super-Linter
+        uses: super-linter/super-linter@v7
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          VALIDATE_ALL_CODEBASE: false
           DEFAULT_BRANCH: master
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
