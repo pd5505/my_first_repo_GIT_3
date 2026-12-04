@@ -1,4 +1,4 @@
----
+
 name: Lint Code Base
 
 on:
@@ -24,4 +24,6 @@ jobs:
         uses: super-linter/super-linter@v7
         env:
           DEFAULT_BRANCH: master
+          FIX_MARKDOWN_PRETTIER: true
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
