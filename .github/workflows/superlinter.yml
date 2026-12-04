@@ -25,5 +25,6 @@ jobs:
         env:
           DEFAULT_BRANCH: master
           FIX_MARKDOWN_PRETTIER: true
+          FIX_YAML_Prettier: true
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
