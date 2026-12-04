@@ -2,7 +2,7 @@ name: Lint Code Base
 
 "on":
   push:
-    branches: [master]
+    branches: [main]
   pull_request:
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
       - name: Super-Linter
         uses: super-linter/super-linter@v7
         env:
-          DEFAULT_BRANCH: master
+          DEFAULT_BRANCH: main
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # 2. Wyłącza rygorystyczne sprawdzanie formatowania Prettierem
           VALIDATE_YAML_PRETTIER: false
