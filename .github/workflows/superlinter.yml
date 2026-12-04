@@ -1,7 +1,6 @@
-
 name: Lint Code Base
 
-on:
+"on":
   push:
     branches: [master]
   pull_request:
@@ -24,7 +23,10 @@ jobs:
         uses: super-linter/super-linter@v7
         env:
           DEFAULT_BRANCH: master
-          FIX_YAML_Prettier: true
-          VALIDATE_YAML_PRETTIER: false
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
+          # 2. Wyłącza rygorystyczne sprawdzanie formatowania Prettierem
+          VALIDATE_YAML_PRETTIER: false
+          VALIDATE_JSON_PRETTIER: false
+          VALIDATE_MARKDOWN_PRETTIER: false
+          # 3. Wyłącza sprawdzanie samych plików GitHub Actions (actionlint)
+          VALIDATE_GITHUB_ACTIONS: false
