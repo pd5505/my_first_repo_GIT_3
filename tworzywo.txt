@@ -1,0 +1,1 @@
+teraz tworzę plik do sprawdzenia przez superlinter
